@@ -1,0 +1,19 @@
+img{
+     width: 350px;
+    height: 350px;
+    border-radius: 9px;
+}
+  
+.img{
+    background-color: rgb(19, 18, 18);
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    
+}
+
+.titulo {
+
+}
+
+.descr
